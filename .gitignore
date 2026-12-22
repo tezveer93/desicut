@@ -1,0 +1,18 @@
+# Build outputs
+build/
+*.apk
+*.aab
+
+# Signing keys — kabhi GitHub par mat daalo
+*.keystore
+*.jks
+
+# Toolchain / SDK (local)
+sdk/
+toolchain/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
